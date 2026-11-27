@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: "typecheck, build, test, pack"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Resolve @crossly/vue (GitHub release until it is on npm)
+        run: bash scripts/use-unpublished.sh @crossly/vue crossly-dev/crossly-vue 0.1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+      # No lockfile is committed yet, so this is `npm install`, not `npm ci`.
+      - name: Install
+        run: npm install --no-audit --no-fund
+      - name: Restore package.json
+        run: git checkout -- package.json
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm test
+      - name: npm pack (dry run)
+        run: npm pack . --dry-run
