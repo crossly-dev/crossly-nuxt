@@ -18,8 +18,8 @@ A Nuxt module for the [Crossly](https://crossly.net) embeddable storefront. Inst
 ## Install
 
 ```bash
-npx nuxi module add @crossly/nuxt
-# or: npm install @crossly/nuxt, then add it to `modules`
+npm install @crossly/nuxt
+# pnpm add @crossly/nuxt · yarn add @crossly/nuxt · bun add @crossly/nuxt
 ```
 
 ```ts
