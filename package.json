@@ -1,6 +1,6 @@
 {
   "name": "@crossly/nuxt",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Nuxt module for the Crossly embeddable storefront: auto-registers the @crossly/vue components and reads your publishable key from runtime config.",
   "license": "MIT",
   "author": "Crossly",
