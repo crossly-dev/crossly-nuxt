@@ -130,6 +130,9 @@ These come from `@crossly/embed` 0.1.0:
 
 ## Links
 
+- [Create a free Crossly account](https://crossly.net/register)
+- [Embeds API reference](https://crossly.net/docs/ref-embeds)
+- [All Crossly developer tools](https://github.com/crossly-dev)
 - Crossly docs: https://crossly.net/docs
 - Vue components: https://github.com/crossly-dev/crossly-vue
 - The elements: https://github.com/crossly-dev/crossly-embed
