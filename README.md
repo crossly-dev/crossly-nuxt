@@ -1,21 +1,26 @@
-# @crossly/nuxt
+<p align="center">
+  <a href="https://crossly.net"><img src="https://crossly.net/logo.png" alt="Crossly" height="64"></a>
+</p>
+<h1 align="center">@crossly/nuxt</h1>
+<p align="center">Nuxt module for the Crossly embeddable storefront: auto-registered catalog, buy button and Vault Markets components for your reselling inventory.</p>
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/official-sdk.svg" alt="Official Crossly SDK" height="28"></a><br>
+  <a href="https://www.npmjs.com/package/@crossly/nuxt"><img src="https://img.shields.io/npm/v/@crossly/nuxt" alt="npm"></a>
+  <a href="https://www.npmjs.com/package/@crossly/nuxt"><img src="https://img.shields.io/npm/dm/@crossly/nuxt" alt="npm downloads"></a>
+  <a href="https://github.com/crossly-dev/crossly-nuxt/actions/workflows/ci.yml"><img src="https://github.com/crossly-dev/crossly-nuxt/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/crossly-dev/crossly-nuxt#compatibility"><img src="https://img.shields.io/badge/nuxt-3.13%2B%20%7C%204-00dc82" alt="Nuxt 3 | 4"></a>
+  <a href="https://github.com/crossly-dev/crossly-nuxt/blob/main/LICENSE"><img src="https://img.shields.io/github/license/crossly-dev/crossly-nuxt" alt="License"></a>
+</p>
+<p align="center">
+  <a href="https://crossly.net/docs">Docs</a> ·
+  <a href="https://crossly.net/docs/ref-embeds">Guide</a> ·
+  <a href="https://crossly.net/register">Free account</a> ·
+  <a href="https://github.com/crossly-dev">All Crossly repos</a>
+</p>
 
-[![npm](https://img.shields.io/npm/v/@crossly/nuxt?color=10b981&label=npm)](https://www.npmjs.com/package/@crossly/nuxt)
-[![CI](https://github.com/crossly-dev/crossly-nuxt/actions/workflows/ci.yml/badge.svg)](https://github.com/crossly-dev/crossly-nuxt/actions/workflows/ci.yml)
-[![Nuxt 3 | 4](https://img.shields.io/badge/nuxt-3.13%2B%20%7C%204-00dc82)](#compatibility)
-[![license](https://img.shields.io/github/license/crossly-dev/crossly-nuxt)](./LICENSE)
+## Quick start
 
-A Nuxt module for the [Crossly](https://crossly.net) embeddable storefront. Install it and you get:
-
-- **Auto-registered components** from [`@crossly/vue`](https://github.com/crossly-dev/crossly-vue):
-  `<CrosslyCatalog>`, `<CrosslyBuyButton>`, `<CrosslyPriceIndex>`, `<CrosslyPriceMark>`. No imports needed.
-- **Your publishable key in runtime config** (`runtimeConfig.public.crossly`), provided to every component, and
-  overridable per environment with `NUXT_PUBLIC_CROSSLY_PUBLISHABLE_KEY`.
-- **`compilerOptions.isCustomElement`** set for `crossly-*`, so you can also write the raw elements in templates.
-- **SSR that works.** The server renders each component's `#fallback` slot. The custom elements are registered in
-  the browser.
-
-## Install
+### Install
 
 ```bash
 npm install @crossly/nuxt
@@ -35,7 +40,7 @@ export default defineNuxtConfig({
 Mint the key in **Crossly → Settings → Embeds**. It is public by design: it can read your own active listings
 and start a checkout, and nothing else.
 
-## Usage
+### Use it
 
 ```vue
 <script setup lang="ts">
@@ -58,7 +63,19 @@ function onLoaded({ listings }: CatalogLoadedDetail) {
 </template>
 ```
 
-A runnable app is in [`examples/nuxt-app`](./examples/nuxt-app).
+A runnable app is in [`examples/nuxt-app`](https://github.com/crossly-dev/crossly-nuxt/tree/main/examples/nuxt-app).
+
+## Overview
+
+A Nuxt module for the [Crossly](https://crossly.net) embeddable storefront. Install it and you get:
+
+- **Auto-registered components** from [`@crossly/vue`](https://github.com/crossly-dev/crossly-vue):
+  `<CrosslyCatalog>`, `<CrosslyBuyButton>`, `<CrosslyPriceIndex>`, `<CrosslyPriceMark>`. No imports needed.
+- **Your publishable key in runtime config** (`runtimeConfig.public.crossly`), provided to every component, and
+  overridable per environment with `NUXT_PUBLIC_CROSSLY_PUBLISHABLE_KEY`.
+- **`compilerOptions.isCustomElement`** set for `crossly-*`, so you can also write the raw elements in templates.
+- **SSR that works.** The server renders each component's `#fallback` slot. The custom elements are registered in
+  the browser.
 
 ## Options
 
@@ -144,4 +161,14 @@ These come from `@crossly/embed` 0.1.0:
 
 ## License
 
-[MIT](./LICENSE)
+[MIT](https://github.com/crossly-dev/crossly-nuxt/blob/main/LICENSE)
+
+---
+
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/crossly.svg" alt="Crossly"></a>
+</p>
+<p align="center">
+  <b>Crossly</b>: list once, sell everywhere.<br>
+  <a href="https://crossly.net">Website</a> · <a href="https://crossly.net/docs">API docs</a> · <a href="https://github.com/crossly-dev/crossly-sdk">SDK</a> · <a href="https://github.com/crossly-dev/crossly-cli">CLI</a> · <a href="https://github.com/crossly-dev/crossly-mcp">MCP</a> · <a href="https://github.com/crossly-dev">All repos</a>
+</p>
