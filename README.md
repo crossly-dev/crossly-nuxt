@@ -37,7 +37,7 @@ export default defineNuxtConfig({
 });
 ```
 
-Mint the key in **Crossly → Settings → Embeds**. It is public by design: it can read your own active listings
+Mint the key in **Crossly → Settings → API & developers → Embed keys**. It is public by design: it can read your own active listings
 and start a checkout, and nothing else.
 
 ### Use it
